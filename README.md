@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Summer Job Flowchart (CLIPS + Python)
 
 ## Autorzy
@@ -15,7 +14,3 @@ Skompilować też można za pomocą:
 pip install pyinstaller
 pip install clipspy
 pyinstaller --onefile --windowed --name SummerJobAdvisor --collect-all clips --add-data "knowledge_base;knowledge_base" --add-data "resources;resources" main.py
-=======
-# clips-summer-job-flowchart
-
->>>>>>> 5c8a6d1741b99e0d94c2a2a308a7de5ff2e05899
